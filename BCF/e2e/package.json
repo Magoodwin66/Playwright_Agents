@@ -1,0 +1,7 @@
+{
+  "name": "bcf-e2e",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test"
+  }
+}
